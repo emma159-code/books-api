@@ -1,0 +1,49 @@
+POST http://localhost:3000/books
+Content-Type: application/json
+
+{
+  "title": "Things Fall Apart",
+  "author": "Chinua Achebe",
+  "genre": "Fiction",
+  "pages": 209,
+  "isbn": "9780385474542"
+}
+
+### Get all books
+GET http://localhost:3000/books
+
+
+### Get book by ID
+GET http://localhost:3000/books/1
+
+### Get a book that does not exist
+GET http://localhost:3000/books/999
+
+
+### Update a book
+PUT http://localhost:3000/books/1
+Content-Type: application/json
+
+{
+  "title": "Clean Code - Updated Edition",
+  "author": "Robert C. Martin",
+  "genre": "Software Engineering",
+  "pages": 500,
+  "isbn": "9780132350884",
+  "available": false
+}
+
+### Update a book that does not exist
+PUT http://localhost:3000/books/999
+Content-Type: application/json
+
+{
+  "title": "Unknown Book"
+}
+
+
+### Delete a book
+DELETE http://localhost:3000/books/1
+
+### Delete a book that does not exist
+DELETE http://localhost:3000/books/999
